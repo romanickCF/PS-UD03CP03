@@ -53,7 +53,7 @@ public class ServidorMetricasUDP {
         String libreStr = Long.toString(memoriaLibre);
         String instaladaStr = Long.toString(memoriaInstalada);
       return String.format(
-               " Memoria instalada: %s bytes | Memoria libre: %s bytes",
+               "Memoria instalada: %s bytes | Memoria libre: %s bytes",
                 instaladaStr,
                 libreStr
         );
