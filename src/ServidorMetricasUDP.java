@@ -17,7 +17,7 @@ public class ServidorMetricasUDP {
                 DatagramPacket peticion = new DatagramPacket(buffer, buffer.length);
                 socket.receive(peticion);
 
-                String comando = new String(peticion.getData(),0, peticion.getLength()).trim();
+                String comando = new String(peticion.getData(),peticion.getOffset(), peticion.getLength()).trim();
                 System.out.println("Recibido de " + peticion.getAddress() +
                         ":" + peticion.getPort() + "-> "+ comando.toUpperCase());
 

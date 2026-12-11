@@ -52,7 +52,7 @@ public class ClienteMetricasUDP {
             DatagramPacket respuesta = new DatagramPacket(buffer, buffer.length);
             try {
                 socket.receive(respuesta);
-                String texto = new String(respuesta.getData(),0,respuesta.getLength(),StandardCharsets.UTF_8);
+                String texto = new String(respuesta.getData(),respuesta.getOffset(),respuesta.getLength(),StandardCharsets.UTF_8);
                 System.out.println("Respuesta: "+ texto );
             }catch (SocketTimeoutException e) {
                 System.out.println("Error: Paquete UDP perdido o servidor inalcanzable");
